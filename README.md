@@ -43,6 +43,7 @@ A curated list of infrastructure, tools, and services designed for the agentic e
 
 - [**Stripe**](https://stripe.com/) – Global payment infrastructure for agentic commerce and billing.
 - [**Coinbase**](https://www.coinbase.com/) – Crypto-native wallets and on-chain payment rails for autonomous agents.
+- [**TWZRD Agent Intel**](https://intel.twzrd.xyz) – On-chain trust scoring and identity verification for AI agents on Solana. Provides `score_agent`, `preflight_check` (free MCP tools) and `get_trust_receipt` (paid, x402) to verify agent wallet reputation before autonomous payments or task delegation.
 
 ## 📬 Communication
 
