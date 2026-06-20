@@ -50,6 +50,12 @@ A curated list of infrastructure, tools, and services designed for the agentic e
 
 - [**Agentmail**](https://agentmail.com/) – Specialized email infrastructure designed for AI agent communication.
 
+## 📊 Observability & Telemetry
+
+*Telemetry and cost tracking for coding-agent runs.*
+
+- [**ax**](https://github.com/Necmttn/ax) – Local graph for agent transcripts, tool calls, and spend from Claude Code, Codex, Cursor, OpenCode, and Pi.
+
 ---
 
 ### Contributing
