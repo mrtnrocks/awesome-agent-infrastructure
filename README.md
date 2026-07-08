@@ -24,6 +24,7 @@ A curated list of infrastructure, tools, and services designed for the agentic e
 - [**Neon**](https://neon.com/use-cases/ai-agents) – Serverless Postgres built for agents to autonomously provision, branch, and manage databases via API.
 - [**Box**](https://www.box.com/) – Enterprise-grade file system and content cloud for agent memory and document management.
 - [**here.now**](https://here.now/) – Instant web hosting for agent-generated artifacts (dashboards, tools, prototypes).
+- [**Tree Ring Memory**](https://github.com/TerminallyLazy/Tree-Ring-Memory) – Local-first memory lifecycle layer for AI agents with explicit recall, forgetting, audit trails, consolidation, and Rust CLI/TUI tooling.
 
 ## 🔒 Security & Secrets
 
