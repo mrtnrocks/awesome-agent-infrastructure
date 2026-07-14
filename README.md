@@ -16,6 +16,7 @@ A curated list of infrastructure, tools, and services designed for the agentic e
 - [**Modal**](https://modal.com/) – High-performance serverless compute for AI models and data-intensive tasks.
 - [**Cloudflare**](https://www.cloudflare.com/) – Global edge network for low-latency agent logic and sandboxed workers.
 - [**Ghost**](https://ghost.build/) – Full computer-use environments and infrastructure to deploy persistent AI agents to dedicated VMs.
+- [**OpenAgentRelay**](https://github.com/ShakespeareLabs/open-agent-relay) – Open-source trusted-LAN runtime boundary that exposes one existing local agent or automation as a keyed, machine-callable capability while source and credentials stay on the publisher machine.
 
 ## 📁 File Systems, Databases & Memory
 
