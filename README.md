@@ -16,6 +16,7 @@ A curated list of infrastructure, tools, and services designed for the agentic e
 - [**Modal**](https://modal.com/) – High-performance serverless compute for AI models and data-intensive tasks.
 - [**Cloudflare**](https://www.cloudflare.com/) – Global edge network for low-latency agent logic and sandboxed workers.
 - [**Ghost**](https://ghost.build/) – Full computer-use environments and infrastructure to deploy persistent AI agents to dedicated VMs.
+- [**SandBase Harness**](https://github.com/sandbaseai/sandbase-harness) – Local-first, self-hosted agent runtime and MCP bridge with sandboxed sessions, artifacts, audit, and replay.
 
 ## 📁 File Systems, Databases & Memory
 
