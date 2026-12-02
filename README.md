@@ -16,7 +16,7 @@ A curated list of infrastructure, tools, and services designed for the agentic e
 - [**Modal**](https://modal.com/) – High-performance serverless compute for AI models and data-intensive tasks.
 - [**Cloudflare**](https://www.cloudflare.com/) – Global edge network for low-latency agent logic and sandboxed workers.
 - [**Ghost**](https://ghost.build/) – Full computer-use environments and infrastructure to deploy persistent AI agents to dedicated VMs.
-- [**Sandscale**](https://sandscale.dev) – Firecracker microVMs for AI coding agents, with a network allowlist, Vault secrets and an audit log.
+- [**Sandscale**](https://sandscale.dev) – Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 
 ## 📁 File Systems, Databases & Memory
 
