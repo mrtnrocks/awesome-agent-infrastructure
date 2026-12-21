@@ -24,6 +24,7 @@ A curated list of infrastructure, tools, and services designed for the agentic e
 - [**Neon**](https://neon.com/use-cases/ai-agents) – Serverless Postgres built for agents to autonomously provision, branch, and manage databases via API.
 - [**Box**](https://www.box.com/) – Enterprise-grade file system and content cloud for agent memory and document management.
 - [**here.now**](https://here.now/) – Instant web hosting for agent-generated artifacts (dashboards, tools, prototypes).
+- [**ReMynd**](https://remyndai.com) – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## 🔒 Security & Secrets
 
